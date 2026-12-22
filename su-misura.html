@@ -195,6 +195,39 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 @media(max-width:859px){
  .paynote,.vatnote,.etsy,.previews figcaption{font-size:16px}
  main a:not(.btn){display:inline-block;max-width:100%;min-height:44px;padding-block:8px;overflow-wrap:anywhere;vertical-align:middle}
+ .calc p{text-align:left}
+}
+.calc,.calc-grid,.calc-risultati,.calc-tabella,.calc-grafico,.calc-campi,.calc-invito{min-width:0;max-width:100%}
+.calc-invito{margin:22px 0}
+.calc-preset,.calc-azioni{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px}
+.calc-preset .btn,.calc-azioni .btn,button.btn{min-height:44px;min-width:44px;border:0;cursor:pointer;font:inherit}
+.calc-grid{display:grid;gap:16px}
+@media(min-width:860px){.calc-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}}
+.calc-campi label,.calc-anni label{display:flex;flex-direction:column;gap:6px;font-weight:700;margin:0 0 12px}
+.calc-campi input,.calc-campi select,.calc-anni input{min-height:44px;padding:8px 10px;border:1px solid #5c6b82;border-radius:8px;font:inherit;color:var(--t);background:#fff;width:100%;max-width:100%}
+.calc-scelta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;border:0;padding:0;min-width:0}
+.calc-scelta legend{font-weight:700;margin:0 0 8px;padding:0}
+.calc-anni{display:grid;gap:8px;grid-template-columns:1fr}
+@media(min-width:520px){.calc-anni{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.calc-risultati{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:520px){.calc-risultati{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.calc-kpi{background:#f5f9ff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
+.calc-kpi strong{display:block;font-size:1.25rem;color:var(--b);line-height:1.2;margin-top:4px}
+.calc-kpi span{color:var(--m);font-size:14px;font-weight:700}
+.calc-tabella{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14px}
+.calc-tabella th,.calc-tabella td{border-bottom:1px solid var(--l);padding:8px 6px;text-align:right;overflow-wrap:anywhere}
+.calc-tabella th:first-child,.calc-tabella td:first-child{text-align:left}
+.calc-tabella th{font-size:13px;color:var(--m)}
+.calc-grafico{display:grid;gap:8px;margin:8px 0 18px}
+.calc-barra{display:grid;grid-template-columns:2.4rem minmax(0,1fr) auto;gap:8px;align-items:center}
+.calc-barra i{display:block;height:14px;border-radius:999px;background:var(--b);min-width:2px}
+.calc-barra.neg i{background:#9A7020}
+.calc-barra b{font-size:13px;font-weight:700;white-space:nowrap}
+.calc-cta{margin-top:8px}
+@media(max-width:859px){
+ .calc-tabella{font-size:12px}
+ .calc-tabella th,.calc-tabella td{padding:8px 4px}
+ .calc-kpi strong{font-size:1.1rem}
 }
 
 </style>
@@ -221,12 +254,12 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 <a class="skip" data-k="skip" href="#contenuto">Vai al contenuto</a>
 <header class="top"><div class="wrap"><div class="bar">
   <a class="brand" data-page="index" href="/"><picture><source srcset="/logo-header.svg" type="image/svg+xml"><img src="/logo-header-80.png" srcset="/logo-header-80.png 1x, /logo-header-160.png 2x" alt="FoglioPEF" width="165" height="40"></picture></a>
-  <nav class="dnav" data-aria="aria_nav" aria-label="Principale"><ul><li><a data-page="index" data-k="nav_home" href="/">Home</a></li><li><a data-page="catalogo" data-k="nav_catalog" href="/catalogo">Catalogo</a></li><li><a data-page="su-misura" data-k="nav_custom" href="/su-misura" aria-current="page">Su misura</a></li><li><a data-page="chi-siamo" data-k="nav_about" href="/chi-siamo">Chi siamo</a></li><li><a data-page="contatti" data-k="nav_contact" href="/contatti">Contatti</a></li></ul></nav>
+  <nav class="dnav" data-aria="aria_nav" aria-label="Principale"><ul><li><a data-page="index" data-k="nav_home" href="/">Home</a></li><li><a data-page="catalogo" data-k="nav_catalog" href="/catalogo">Catalogo</a></li><li><a data-page="calcolatore" data-k="nav_calc" href="/calcolatore">Calcolatore</a></li><li><a data-page="su-misura" data-k="nav_custom" href="/su-misura" aria-current="page">Su misura</a></li><li><a data-page="chi-siamo" data-k="nav_about" href="/chi-siamo">Chi siamo</a></li><li><a data-page="contatti" data-k="nav_contact" href="/contatti">Contatti</a></li></ul></nav>
   <nav class="lingue" data-aria="aria_lang" aria-label="Lingua"><a href="/su-misura" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="/en/su-misura" hreflang="en" lang="en">English</a><a href="/es/su-misura" hreflang="es" lang="es">Español</a><a href="/de/su-misura" hreflang="de" lang="de">Deutsch</a></nav>
   <details class="lingua-menu"><summary data-aria="aria_lang" aria-label="Lingua: IT ▾">IT ▾</summary><nav data-aria="aria_lang" aria-label="Lingua"><a href="/su-misura" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="/en/su-misura" hreflang="en" lang="en">English</a><a href="/es/su-misura" hreflang="es" lang="es">Español</a><a href="/de/su-misura" hreflang="de" lang="de">Deutsch</a></nav></details>
   <details class="menu">
     <summary><span class="when-closed" data-k="menu_open">Menu</span><span class="when-open" data-k="menu_close">Chiudi</span></summary>
-    <nav data-aria="aria_menu" aria-label="Menu"><ul><li><a data-page="index" data-k="nav_home" href="/">Home</a></li><li><a data-page="catalogo" data-k="nav_catalog" href="/catalogo">Catalogo</a></li><li><a data-page="su-misura" data-k="nav_custom" href="/su-misura" aria-current="page">Su misura</a></li><li><a data-page="chi-siamo" data-k="nav_about" href="/chi-siamo">Chi siamo</a></li><li><a data-page="contatti" data-k="nav_contact" href="/contatti">Contatti</a></li></ul></nav>
+    <nav data-aria="aria_menu" aria-label="Menu"><ul><li><a data-page="index" data-k="nav_home" href="/">Home</a></li><li><a data-page="catalogo" data-k="nav_catalog" href="/catalogo">Catalogo</a></li><li><a data-page="calcolatore" data-k="nav_calc" href="/calcolatore">Calcolatore</a></li><li><a data-page="su-misura" data-k="nav_custom" href="/su-misura" aria-current="page">Su misura</a></li><li><a data-page="chi-siamo" data-k="nav_about" href="/chi-siamo">Chi siamo</a></li><li><a data-page="contatti" data-k="nav_contact" href="/contatti">Contatti</a></li></ul></nav>
   </details>
 </div></div></header>
 <main id="contenuto" tabindex="-1">

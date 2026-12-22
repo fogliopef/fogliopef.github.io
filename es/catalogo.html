@@ -195,6 +195,39 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 @media(max-width:859px){
  .paynote,.vatnote,.etsy,.previews figcaption{font-size:16px}
  main a:not(.btn){display:inline-block;max-width:100%;min-height:44px;padding-block:8px;overflow-wrap:anywhere;vertical-align:middle}
+ .calc p{text-align:left}
+}
+.calc,.calc-grid,.calc-risultati,.calc-tabella,.calc-grafico,.calc-campi,.calc-invito{min-width:0;max-width:100%}
+.calc-invito{margin:22px 0}
+.calc-preset,.calc-azioni{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px}
+.calc-preset .btn,.calc-azioni .btn,button.btn{min-height:44px;min-width:44px;border:0;cursor:pointer;font:inherit}
+.calc-grid{display:grid;gap:16px}
+@media(min-width:860px){.calc-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}}
+.calc-campi label,.calc-anni label{display:flex;flex-direction:column;gap:6px;font-weight:700;margin:0 0 12px}
+.calc-campi input,.calc-campi select,.calc-anni input{min-height:44px;padding:8px 10px;border:1px solid #5c6b82;border-radius:8px;font:inherit;color:var(--t);background:#fff;width:100%;max-width:100%}
+.calc-scelta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;border:0;padding:0;min-width:0}
+.calc-scelta legend{font-weight:700;margin:0 0 8px;padding:0}
+.calc-anni{display:grid;gap:8px;grid-template-columns:1fr}
+@media(min-width:520px){.calc-anni{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.calc-risultati{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:520px){.calc-risultati{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.calc-kpi{background:#f5f9ff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
+.calc-kpi strong{display:block;font-size:1.25rem;color:var(--b);line-height:1.2;margin-top:4px}
+.calc-kpi span{color:var(--m);font-size:14px;font-weight:700}
+.calc-tabella{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14px}
+.calc-tabella th,.calc-tabella td{border-bottom:1px solid var(--l);padding:8px 6px;text-align:right;overflow-wrap:anywhere}
+.calc-tabella th:first-child,.calc-tabella td:first-child{text-align:left}
+.calc-tabella th{font-size:13px;color:var(--m)}
+.calc-grafico{display:grid;gap:8px;margin:8px 0 18px}
+.calc-barra{display:grid;grid-template-columns:2.4rem minmax(0,1fr) auto;gap:8px;align-items:center}
+.calc-barra i{display:block;height:14px;border-radius:999px;background:var(--b);min-width:2px}
+.calc-barra.neg i{background:#9A7020}
+.calc-barra b{font-size:13px;font-weight:700;white-space:nowrap}
+.calc-cta{margin-top:8px}
+@media(max-width:859px){
+ .calc-tabella{font-size:12px}
+ .calc-tabella th,.calc-tabella td{padding:8px 4px}
+ .calc-kpi strong{font-size:1.1rem}
 }
 
 </style>
@@ -235,6 +268,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <nav class="crumb" aria-label="Ruta"><ol><li><a href="/es">Inicio</a></li><li>Catálogo de modelos Excel FoglioPEF</li></ol></nav>
   <h1>Catálogo de modelos Excel FoglioPEF</h1>
   <p>Ediciones en español ya a la venta. Si un paquete tiene solo la edición en inglés, la ficha muestra esa edición, con su precio y su enlace.</p>
+  
   <div class="note"><p>Los precios de las ediciones en español son de lista, en euros. La edición en inglés de los paquetes publicados solo en inglés está en dólares. <a href="https://fogliopef.gumroad.com" target="_blank" rel="noopener noreferrer">fogliopef.gumroad.com.<span class="vh"> (se abre en una pestaña nueva)</span></a></p><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p></div>
   <section class="previews"><h2>Vista previa de las hojas</h2><div class="picked-grid"><figure><img class="sheet" src="/media/sheet-budget-es.webp" srcset="/media/sheet-budget-es-400.webp 400w, /media/sheet-budget-es-600.webp 600w, /media/sheet-budget-es-800.webp 800w, /media/sheet-budget-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="1739" loading="lazy" decoding="async" alt="Captura de la hoja Excel del presupuesto mensual, con los datos de ejemplo del archivo"><figcaption>Presupuesto mensual, datos de ejemplo del archivo</figcaption></figure><figure><img class="sheet" src="/media/sheet-property-es.webp" srcset="/media/sheet-property-es-400.webp 400w, /media/sheet-property-es-600.webp 600w, /media/sheet-property-es-800.webp 800w, /media/sheet-property-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="1025" loading="lazy" decoding="async" alt="Captura de la hoja Excel de análisis de un inmueble, con los datos de ejemplo del archivo"><figcaption>Análisis de un inmueble, datos de ejemplo del archivo</figcaption></figure><figure><img class="sheet" src="/media/sheet-plan-es.webp" srcset="/media/sheet-plan-es-400.webp 400w, /media/sheet-plan-es-600.webp 600w, /media/sheet-plan-es-800.webp 800w, /media/sheet-plan-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="726" loading="lazy" decoding="async" alt="Captura de la hoja Excel de resultados de una promoción, con los datos de ejemplo del archivo"><figcaption>Resultados de una promoción, datos de ejemplo del archivo</figcaption></figure></div></section>
   <div class="filtri"><div class="chipbar" role="radiogroup" aria-label="Filtros del catálogo"><label class="chip"><input type="radio" name="filtro" id="filtro-tutti" checked>Todos</label><label class="chip"><input type="radio" name="filtro" id="filtro-gratuiti">Gratuitos</label><label class="chip"><input type="radio" name="filtro" id="filtro-immobiliare">Inmobiliario</label><label class="chip"><input type="radio" name="filtro" id="filtro-budget">Presupuesto y caja</label></div><section class="sez"><h2>Gratuitos</h2><div class="grid"><article class="card" id="free-budget-es" data-cat="budget gratuiti">

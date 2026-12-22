@@ -478,4 +478,10 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://fogliopef.github.io/jv-waterfall-excel"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fogliopef.github.io/jv-waterfall-excel"/>
   </url>
+  <url>
+    <loc>https://fogliopef.github.io/calcolatore</loc>
+    <lastmod>2026-10-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogliopef.github.io/calcolatore"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogliopef.github.io/calcolatore"/>
+  </url>
 </urlset>
