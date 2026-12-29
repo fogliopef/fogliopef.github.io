@@ -172,6 +172,27 @@ footer nav{margin-top:8px}
 .guide a{font-weight:700}
 .prodotto-figura{margin:16px 0}
 .prodotto-figura img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
+.video-demo{margin:22px 0 8px}
+.video-demo h2{margin-top:0}
+.video-demo-riga{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+.video-blocco{width:min(360px,100%);max-width:100%}
+.video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
+.video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
+.video-copertina,.video-avvio,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0}
+.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
+.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
+.video-demo-testo{min-width:0;flex:1 1 auto}
+.video-demo-testo p{margin:0}
+@media(min-width:860px){
+ .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
+ .video-blocco{flex:0 0 340px;width:340px}
+}
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
 @media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(260px,.9fr);gap:32px}}
@@ -268,6 +289,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <p class="lead">The Net Worth, FIRE and Debt Payoff Tracker follows assets and liabilities month by month, runs a financial-independence scenario with the return, inflation and withdrawal rate you choose, and compares snowball and avalanche payoff on up to 10 debts. Price: $15.</p>
   <p class="price"><strong>$15</strong></p>
   <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/patrimonio-fire-en" target="_blank" rel="noopener noreferrer">Buy · $15<span class="vh"> (opens in a new tab)</span></a><p class="vatnote">When paying by card on Gumroad, EU private customers may have their country&#x27;s VAT added at checkout by Gumroad.</p><p class="paynote">Secure payment on Gumroad</p></div>
+  
   <section><h2>Assets and liabilities over time</h2><p>You can list up to 15 assets and 10 liabilities. The history sheet keeps 36 monthly rows of assets, liabilities, net worth, monthly change and saving rate, with a chart.</p></section><section><h2>Financial independence scenario with your assumptions</h2><p>Return, inflation and withdrawal rate are inputs. Pre-filled values are labelled examples. The sheet shows the FIRE figure, the gap, years to financial independence, a Coast-FIRE check, a 3×3 sensitivity table and a 50-year projection.</p></section><section><h2>Debt payoff: snowball or avalanche</h2><p>Avalanche pays the highest rate first. Snowball pays the smallest balance first. Both schedules can run up to 360 months and roll freed-up minimum payments into the next debt.</p></section><section><h2>What the workbook includes</h2><p>Nine sheets, from instructions to checks, with 14 automatic integrity checks. Values are entered by hand. The file is built for Excel and LibreOffice Calc.</p></section><section><h2>Sample dashboard</h2><figure class="prodotto-figura"><img src="/media/patrimonio-fire-en.webp" srcset="/media/patrimonio-fire-en-400.webp 400w, /media/patrimonio-fire-en-600.webp 600w, /media/patrimonio-fire-en-800.webp 800w, /media/patrimonio-fire-en.webp 1200w" sizes="(max-width: 1040px) calc(100vw - 32px), 1008px" width="1200" height="463" loading="lazy" decoding="async" alt="Sample net worth, FIRE and debt payoff tracker"></figure></section><section><h2>Related models</h2><ul class="guide"><li><a href="/en/investment-portfolio-tracker">Investment portfolio tracker ($19)</a></li><li><a href="/en/annual-budget-spreadsheet">Annual budget ($19)</a></li><li><a href="/en/catalogo">Catalog</a></li></ul></section>
   <section><h2>How to read the results</h2><p>The models are calculation tools: they are not financial, tax or legal advice.</p></section>
   <section class="faq"><h2>Questions</h2><dl><dt>What does the net worth tracker follow?</dt><dd>It follows your assets and liabilities over time, with a 36-month history.</dd><dt>Which debt payoff methods are included?</dt><dd>The snowball method and the avalanche method, with month-by-month schedules.</dd><dt>What is the FIRE part?</dt><dd>A financial independence scenario calculated with the return, inflation and withdrawal rate you enter.</dd><dt>What is the price?</dt><dd>The list price is $15.</dd></dl></section>

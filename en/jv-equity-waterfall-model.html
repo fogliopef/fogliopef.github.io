@@ -172,6 +172,27 @@ footer nav{margin-top:8px}
 .guide a{font-weight:700}
 .prodotto-figura{margin:16px 0}
 .prodotto-figura img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
+.video-demo{margin:22px 0 8px}
+.video-demo h2{margin-top:0}
+.video-demo-riga{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+.video-blocco{width:min(360px,100%);max-width:100%}
+.video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
+.video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
+.video-copertina,.video-avvio,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0}
+.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
+.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
+.video-demo-testo{min-width:0;flex:1 1 auto}
+.video-demo-testo p{margin:0}
+@media(min-width:860px){
+ .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
+ .video-blocco{flex:0 0 340px;width:340px}
+}
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
 @media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(260px,.9fr);gap:32px}}
@@ -268,6 +289,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <p class="lead">The JV / Equity Waterfall model splits project equity cash flows between two partners: return of capital, preferred return, optional catch-up and splits across three IRR hurdles. It shows each partner&#x27;s distributions, IRR, multiple and profit share. A bonus pack adds Word templates for a memorandum, a teaser and a letter of intent. Price: $59.</p>
   <p class="price"><strong>$59</strong></p>
   <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/jv-waterfall-en" target="_blank" rel="noopener noreferrer">Buy · $59<span class="vh"> (opens in a new tab)</span></a><p class="vatnote">When paying by card on Gumroad, EU private customers may have their country&#x27;s VAT added at checkout by Gumroad.</p><p class="paynote">Secure payment on Gumroad</p></div>
+  
   <section><h2>Splitting equity cash flows between two partners</h2><p>You enter one net equity cash flow per period, up to 120 periods. Periods per year can be 1, 2, 4 or 12. Capital calls are negative and distributions are positive.</p></section><section><h2>Preferred return</h2><p>Preferred return can be compound or simple. The LP share of capital is an input.</p></section><section><h2>Catch-up</h2><p>Catch-up can be switched on or off. You set the percent to the GP and the target GP profit share.</p></section><section><h2>Three IRR hurdles</h2><p>Three LP IRR hurdles and four splits, labelled A to D, drive the remaining cash after capital, preferred return and catch-up.</p></section><section><h2>LP/GP IRR and multiple</h2><p>Results show capital, distributions, profit, IRR, equity multiple and profit share versus capital share for LP and GP. A sensitivity sheet reruns nine cases that scale positive cash flows.</p></section><section><h2>Bank and investor pack: Word templates</h2><p>The bonus folder holds educational Word templates with placeholders: an information memorandum, a one-page teaser and a non-binding letter of intent. Each file is marked as a template to adapt with legal counsel.</p></section><section><h2>What the workbook includes</h2><p>Seven Excel sheets plus the Word templates. The file opens in Excel and Google Sheets.</p></section><section><h2>Sample dashboard</h2><figure class="prodotto-figura"><img src="/media/jv-waterfall-en.webp" srcset="/media/jv-waterfall-en-400.webp 400w, /media/jv-waterfall-en-600.webp 600w, /media/jv-waterfall-en-800.webp 800w, /media/jv-waterfall-en.webp 1200w" sizes="(max-width: 1040px) calc(100vw - 32px), 1008px" width="1200" height="682" loading="lazy" decoding="async" alt="Sample JV equity waterfall results for two partners"></figure></section><section><h2>Related models</h2><ul class="guide"><li><a href="/en/real-estate-development-model">Pack Pro ($69)</a></li><li><a href="/en/owners-construction-budget-draw-tracker">Construction budget tracker ($35)</a></li><li><a href="/en/catalogo">Catalog</a></li></ul></section>
   <section><h2>How to read the results</h2><p>The models are calculation tools: they are not financial, tax or legal advice.</p></section>
   <section class="faq"><h2>Questions</h2><dl><dt>How many partners does the waterfall cover?</dt><dd>It splits project equity cash flows between two partners.</dd><dt>Which waterfall tiers are included?</dt><dd>Return of capital, preferred return, catch-up and three IRR hurdles.</dd><dt>What is in the Bank and Investor Pack?</dt><dd>Word templates for an information memorandum, a teaser and a letter of intent.</dd><dt>What is the price?</dt><dd>The list price is $59.</dd></dl></section>

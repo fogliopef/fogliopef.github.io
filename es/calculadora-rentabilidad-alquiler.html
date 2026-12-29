@@ -174,6 +174,27 @@ footer nav{margin-top:8px}
 .guide a{font-weight:700}
 .prodotto-figura{margin:16px 0}
 .prodotto-figura img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
+.video-demo{margin:22px 0 8px}
+.video-demo h2{margin-top:0}
+.video-demo-riga{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+.video-blocco{width:min(360px,100%);max-width:100%}
+.video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
+.video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
+.video-copertina,.video-avvio,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0}
+.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
+.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
+.video-demo-testo{min-width:0;flex:1 1 auto}
+.video-demo-testo p{margin:0}
+@media(min-width:860px){
+ .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
+ .video-blocco{flex:0 0 340px;width:340px}
+}
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
 @media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(260px,.9fr);gap:32px}}
@@ -271,6 +292,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <p class="price"><strong>24 €</strong></p>
   <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/pack-base-es" target="_blank" rel="noopener noreferrer">Comprar · 24 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
   <p class="etsy"><a href="https://fogliopef.etsy.com/listing/4604490886/budget-spreadsheet-excel-household-cash" target="_blank" rel="noopener">También disponible en Etsy<span class="vh"> (se abre en una pestaña nueva)</span></a></p>
+  
   <section><h2>Cómo se calcula la rentabilidad de un alquiler</h2><p>Rentabilidad bruta = alquiler anual / precio de compra. La neta resta gastos, impuestos y periodos vacíos y divide por el coste total de la compra.</p></section><section><h2>Qué contiene el Pack Base</h2><p>Análisis de un inmueble en alquiler, presupuesto mensual y flujo de caja a 12 meses.</p></section><section><h2>Ejemplo de panel</h2><figure class="prodotto-figura"><img src="/media/pack-base-es.webp" width="700" height="598" loading="lazy" decoding="async" alt="Panel de ejemplo del Pack Base para un inmueble en alquiler"></figure></section>
   <section><h2>Cómo leer los resultados</h2><p>Los modelos son herramientas de cálculo: no son asesoramiento financiero, fiscal ni legal.</p></section>
   <section class="faq"><h2>Preguntas frecuentes</h2><dl><dt>¿Cómo se calcula la rentabilidad de un alquiler?</dt><dd>Rentabilidad bruta = alquiler anual / precio de compra; la neta resta gastos, impuestos y periodos vacíos y divide por el coste total de la compra.</dd></dl></section>

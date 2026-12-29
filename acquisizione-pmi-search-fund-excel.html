@@ -172,6 +172,27 @@ footer nav{margin-top:8px}
 .guide a{font-weight:700}
 .prodotto-figura{margin:16px 0}
 .prodotto-figura img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
+.video-demo{margin:22px 0 8px}
+.video-demo h2{margin-top:0}
+.video-demo-riga{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+.video-blocco{width:min(360px,100%);max-width:100%}
+.video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
+.video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
+.video-copertina,.video-avvio,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0}
+.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
+.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
+.video-demo-testo{min-width:0;flex:1 1 auto}
+.video-demo-testo p{margin:0}
+@media(min-width:860px){
+ .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
+ .video-blocco{flex:0 0 340px;width:340px}
+}
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
 @media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(260px,.9fr);gap:32px}}
@@ -268,6 +289,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <p class="lead">Il piano di acquisizione PMI e Search Fund ricostruisce l&#x27;EBITDA normalizzato, prezza l&#x27;operazione con il multiplo EV/EBITDA e mette in fila fonti e impieghi, debito senior, vendor loan, earn-out, DSCR, MOIC e IRR. Undici fogli coprono 5 anni, con versione dimostrativa e versione vuota. Prezzo: 59 €.</p>
   <p class="price"><strong>59 €</strong></p>
   <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/gimqhh" target="_blank" rel="noopener noreferrer">Acquista · 59 €<span class="vh"> (si apre in una nuova scheda)</span></a><p class="vatnote">Con carta su Gumroad, ai clienti privati dell&#x27;UE Gumroad può aggiungere l&#x27;IVA del loro paese al pagamento.</p><p class="paynote">Pagamento sicuro su Gumroad</p></div>
+  
   <section><h2>Valutazione con EBITDA normalizzato</h2><p>Lo storico di 3 anni raccoglie le rettifiche su compensi dei soci, costi non ricorrenti e canoni figurativi, fino all&#x27;EBITDA normalizzato. Il prezzo usa il multiplo EV/EBITDA, con aggiustamenti di posizione finanziaria netta e capitale circolante.</p></section><section><h2>Fonti e impieghi dell&#x27;acquisizione</h2><p>Fonti e impieghi combinano mezzi propri, debito senior, vendor loan ed earn-out, insieme ai costi di transazione.</p></section><section><h2>Finanziamento bancario e prestito del venditore</h2><p>Il debito senior può avere preammortamento e cash sweep. Il vendor loan può avere interessi capitalizzati. L&#x27;earn-out resta una voce distinta.</p></section><section><h2>DSCR dell&#x27;operazione</h2><p>Il foglio debito mostra DSCR, leva debito netto/EBITDA e interest coverage, con l&#x27;esito dei covenant.</p></section><section><h2>TIR e multiplo sul capitale (MOIC)</h2><p>L&#x27;uscita all&#x27;Anno 5 calcola valore dell&#x27;equity, MOIC e IRR, e il waterfall tra investitori e searcher.</p></section><section><h2>Versione dimostrativa e versione vuota</h2><p>Lo ZIP contiene il file con dati di esempio, la versione vuota con le stesse formule e una guida PDF di 1 pagina.</p></section><section><h2>Cosa contiene il modello</h2><p>Undici fogli in euro, quattro matrici 5×5 e dashboard con 3 grafici. Si apre in Excel e Google Sheets.</p></section><section><h2>Esempio di cruscotto</h2><figure class="prodotto-figura"><img src="/media/acquisizione-pmi-it.webp" srcset="/media/acquisizione-pmi-it-400.webp 400w, /media/acquisizione-pmi-it-600.webp 600w, /media/acquisizione-pmi-it-800.webp 800w, /media/acquisizione-pmi-it.webp 1200w" sizes="(max-width: 1040px) calc(100vw - 32px), 1008px" width="1200" height="675" loading="lazy" decoding="async" alt="Dashboard di esempio del piano di acquisizione PMI"></figure></section><section><h2>Modelli collegati</h2><ul class="guide"><li><a href="/valutazione-azienda-pmi-excel">Valutazione PMI (49 €)</a></li><li><a href="/tesoreria-dscr-excel">Kit Tesoreria e DSCR (59 €)</a></li><li><a href="/catalogo">Catalogo</a></li></ul></section>
   <section><h2>Come leggere i risultati</h2><p>I modelli sono strumenti di calcolo: non sono consulenza finanziaria, fiscale o legale.</p></section>
   <section class="faq"><h2>Domande frequenti</h2><dl><dt>Come viene valutata l&#x27;azienda target?</dt><dd>Il modello ricostruisce l&#x27;EBITDA normalizzato e calcola il prezzo con il multiplo EV/EBITDA.</dd><dt>Come si finanzia l&#x27;acquisizione?</dt><dd>Con il prospetto fonti e impieghi, che combina mezzi propri, finanziamento bancario, prestito del venditore ed earn-out.</dd><dt>Quali indicatori di ritorno calcola?</dt><dd>Il DSCR, il TIR e il multiplo sul capitale investito (MOIC), con uscita all&#x27;Anno 5.</dd><dt>Quanto costa il modello di acquisizione?</dt><dd>Il prezzo di listino è 59 €.</dd></dl></section>

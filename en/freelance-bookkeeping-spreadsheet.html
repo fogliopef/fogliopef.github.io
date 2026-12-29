@@ -172,6 +172,27 @@ footer nav{margin-top:8px}
 .guide a{font-weight:700}
 .prodotto-figura{margin:16px 0}
 .prodotto-figura img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
+.video-demo{margin:22px 0 8px}
+.video-demo h2{margin-top:0}
+.video-demo-riga{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+.video-blocco{width:min(360px,100%);max-width:100%}
+.video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
+.video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
+.video-copertina,.video-avvio,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0}
+.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
+.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
+.video-demo-testo{min-width:0;flex:1 1 auto}
+.video-demo-testo p{margin:0}
+@media(min-width:860px){
+ .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
+ .video-blocco{flex:0 0 340px;width:340px}
+}
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
 @media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(260px,.9fr);gap:32px}}
@@ -268,6 +289,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <p class="lead">The Freelance Bookkeeping workbook is a cash-basis ledger of up to 500 transactions, with a monthly profit and loss, balances by account, indicative sales tax or VAT, and a tax reserve at a rate you choose. Price: $19.</p>
   <p class="price"><strong>$19</strong></p>
   <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/dgith" target="_blank" rel="noopener noreferrer">Buy · $19<span class="vh"> (opens in a new tab)</span></a><p class="vatnote">When paying by card on Gumroad, EU private customers may have their country&#x27;s VAT added at checkout by Gumroad.</p><p class="paynote">Secure payment on Gumroad</p></div>
+  
   <section><h2>Cash-basis ledger of up to 500 transactions</h2><p>Each row is one transaction, with a row check. Rows with a warning stay out of the totals until you correct them. Money is counted when it is received or paid.</p></section><section><h2>Monthly profit and loss</h2><p>The profit and loss sheet groups income and expenses by category and month, and shows revenue, costs and profit.</p></section><section><h2>Balances by account</h2><p>Account balances start from opening balances and update with the ledger rows.</p></section><section><h2>Tax reserve at a rate you choose</h2><p>You enter a tax set-aside rate and choose whether it applies to profit or to revenue. The sheet shows the annual set-aside and the monthly share of each dollar of revenue. The 25% in the sample file is a placeholder.</p></section><section><h2>What the workbook includes</h2><p>Settings, ledger, profit and loss, tax reserve and checks, plus a blank workbook and a PDF guide. The file opens in Excel and Google Sheets.</p></section><section><h2>Sample dashboard</h2></section><section><h2>Related models</h2><ul class="guide"><li><a href="/en/annual-budget-spreadsheet">Annual budget ($19)</a></li><li><a href="/en/13-week-cash-flow-dscr">Treasury and DSCR kit ($59)</a></li><li><a href="/en/catalogo">Catalog</a></li></ul></section>
   <section><h2>How to read the results</h2><p>The models are calculation tools: they are not financial, tax or legal advice.</p></section>
   <section class="faq"><h2>Questions</h2><dl><dt>How many transactions does the ledger hold?</dt><dd>Up to 500 transactions.</dd><dt>How is the tax reserve calculated?</dt><dd>At a rate you choose, applied to the figures in the ledger.</dd><dt>What else does it show?</dt><dd>A monthly profit and loss and balances by account.</dd><dt>What is the price?</dt><dd>The list price is $19.</dd></dl></section>

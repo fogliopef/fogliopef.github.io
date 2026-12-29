@@ -172,6 +172,27 @@ footer nav{margin-top:8px}
 .guide a{font-weight:700}
 .prodotto-figura{margin:16px 0}
 .prodotto-figura img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
+.video-demo{margin:22px 0 8px}
+.video-demo h2{margin-top:0}
+.video-demo-riga{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+.video-blocco{width:min(360px,100%);max-width:100%}
+.video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
+.video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
+.video-copertina,.video-avvio,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0}
+.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
+.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
+.video-demo-testo{min-width:0;flex:1 1 auto}
+.video-demo-testo p{margin:0}
+@media(min-width:860px){
+ .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
+ .video-blocco{flex:0 0 340px;width:340px}
+}
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
 @media(min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(260px,.9fr);gap:32px}}
@@ -268,6 +289,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <p class="lead">Il PEF Accumulo a batteria valuta un BESS stand-alone oppure abbinato a un impianto fotovoltaico, su un orizzonte di 15 anni. Undici fogli coprono cicli, efficienza, degrado, augmentation, ricavi per fonte, DSRA, cash sweep, DSCR, LLCR, PLCR e LCOS. Prezzo: 69 €.</p>
   <p class="price"><strong>69 €</strong></p>
   <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/movdkd" target="_blank" rel="noopener noreferrer">Acquista · 69 €<span class="vh"> (si apre in una nuova scheda)</span></a><p class="vatnote">Con carta su Gumroad, ai clienti privati dell&#x27;UE Gumroad può aggiungere l&#x27;IVA del loro paese al pagamento.</p><p class="paynote">Pagamento sicuro su Gumroad</p></div>
+  
   <section><h2>Modalità stand-alone e abbinato a fotovoltaico</h2><p>Scegli la modalità Stand-alone o Abbinato a FV. Nella seconda, la quota di carica da surplus FV resta regolabile.</p></section><section><h2>Orizzonte di 15 anni</h2><p>Produzione, ricavi, costi e debito coprono 15 anni, con decommissioning all&#x27;Anno 15. Il caso di esempio è un impianto da 10 MW / 40 MWh, con augmentation all&#x27;Anno 8.</p></section><section><h2>DSRA e cash sweep</h2><p>Il debito senior può avere preammortamento, DSRA e cash sweep sullo stesso anno.</p></section><section><h2>DSCR, LLCR e PLCR</h2><p>Il foglio covenant calcola DSCR, LLCR e PLCR per la banca, insieme agli altri controlli di sostenibilità.</p></section><section><h2>Costo livellato dello stoccaggio (LCOS)</h2><p>Il LCOS si calcola sul profilo energetico e sullo stack ricavi: arbitraggio, servizi ancillari, capacità e autoconsumo FV.</p></section><section><h2>Versione dimostrativa e versione vuota</h2><p>Lo ZIP contiene il file con dati di esempio, la versione vuota e una guida PDF di 1 pagina.</p></section><section><h2>Cosa contiene il modello</h2><p>Undici fogli in euro, tre matrici 5×5 e dashboard con 3 grafici. Si apre in Excel e Google Sheets.</p></section><section><h2>Esempio di cruscotto</h2><figure class="prodotto-figura"><img src="/media/accumulo-bess-it.webp" srcset="/media/accumulo-bess-it-400.webp 400w, /media/accumulo-bess-it-600.webp 600w, /media/accumulo-bess-it-800.webp 800w, /media/accumulo-bess-it.webp 1200w" sizes="(max-width: 1040px) calc(100vw - 32px), 1008px" width="1200" height="675" loading="lazy" decoding="async" alt="Dashboard di esempio del piano di accumulo a batteria BESS"></figure></section><section><h2>Modelli collegati</h2><ul class="guide"><li><a href="/fotovoltaico-b2b-cer-excel">Fotovoltaico B2B e CER (59 €)</a></li><li><a href="/tesoreria-dscr-excel">Kit Tesoreria e DSCR (59 €)</a></li><li><a href="/catalogo">Catalogo</a></li></ul></section>
   <section><h2>Come leggere i risultati</h2><p>I modelli sono strumenti di calcolo: non sono consulenza finanziaria, fiscale o legale.</p></section>
   <section class="faq"><h2>Domande frequenti</h2><dl><dt>Quali configurazioni prevede il modello?</dt><dd>La modalità stand-alone e la modalità abbinata a un impianto fotovoltaico.</dd><dt>Su quanti anni lavora il modello?</dt><dd>Su un orizzonte di 15 anni, con undici fogli.</dd><dt>Quali indicatori bancari calcola?</dt><dd>DSCR, LLCR e PLCR, oltre a DSRA, cash sweep e LCOS.</dd><dt>Quanto costa il modello BESS?</dt><dd>Il prezzo di listino è 69 €.</dd></dl></section>
