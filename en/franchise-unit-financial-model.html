@@ -81,7 +81,7 @@ main>.wrap{padding-top:20px}
 .grid{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.grid.trio{grid-template-columns:repeat(3,1fr)}}
-.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column}
+.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;scroll-margin-top:80px}
 .card h3{font-size:1.15rem;margin:0 0 8px;line-height:1.3}
 .card p{margin:0 0 10px}
 .price{font-size:18px;margin:0 0 8px}
@@ -178,20 +178,34 @@ footer nav{margin-top:8px}
 .video-blocco{width:min(360px,100%);max-width:100%}
 .video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
 .video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
-.video-copertina,.video-avvio,.video-comandi{display:none}
-.video-pronto .video-copertina{display:block;position:absolute;inset:0}
-.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
-.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
-.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
-.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
-.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
-.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-copertina,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0;cursor:pointer}
+.video-pronto.video-avviato .video-copertina{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 8px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.video-comandi .video-play{background:var(--b);border-color:var(--b);color:#fff}
+.video-comandi .video-play:hover{background:var(--bd);border-color:var(--bd);color:#fff}
+.video-avanzamento{flex:1 1 56px;min-width:44px;display:flex;align-items:center;min-height:44px}
 .video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
 .video-demo-testo{min-width:0;flex:1 1 auto}
 .video-demo-testo p{margin:0}
+.card[data-video]{grid-column:1/-1}
+.card-video-riga{display:flex;flex-direction:column;gap:16px}
+.card-corpo{min-width:0}
+.card[data-video] .card-art{width:100%;max-width:560px;height:auto;margin:0 0 12px}
+.card[data-video] .video-demo{margin:0}
+.card[data-video] .video-demo h2{font-size:1.05rem;margin:0 0 8px}
+.card[data-video] .video-blocco{width:min(300px,100%)}
+@media(min-width:700px){
+ .card-video-riga{flex-direction:row;align-items:flex-start;gap:20px}
+ .card-corpo{flex:1 1 auto}
+ .card[data-video] .video-blocco{flex:0 0 270px;width:270px}
+}
 @media(min-width:860px){
  .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
  .video-blocco{flex:0 0 340px;width:340px}
+ .card-video-riga{gap:24px}
+ .card[data-video] .video-blocco{flex:0 0 300px;width:300px}
 }
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
@@ -267,7 +281,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fogliopef.github.io/og-en.png">
 <meta name="twitter:image:alt" content="Excel models for deciding with the numbers">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://fogliopef.github.io/#organization", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "email": "fogliopef.team@gmail.com", "logo": {"@type": "ImageObject", "url": "https://fogliopef.github.io/favicon-512.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://fogliopef.github.io/#website", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "inLanguage": ["it", "en", "es", "de"], "publisher": {"@id": "https://fogliopef.github.io/#organization"}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fogliopef.github.io/en"}, {"@type": "ListItem", "position": 2, "name": "Financial model for a new franchise unit in Excel", "item": "https://fogliopef.github.io/en/franchise-unit-financial-model"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Financial model for a new franchise unit in Excel", "description": "Franchise unit financial model for Excel and Google Sheets: initial fee, royalties, fit-out, revenue ramp-up, financing, DSCR and franchisee return. $59.", "sku": "franchising-en", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/franchising-en.webp", "offers": {"@type": "Offer", "price": "59", "priceCurrency": "USD", "url": "https://fogliopef.gumroad.com/l/qakikd", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "US"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "US", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which franchise costs are included?", "acceptedAnswer": {"@type": "Answer", "text": "Initial fee, royalties, marketing fund, fixed fee, fit-out and equipment."}}, {"@type": "Question", "name": "What level of detail does the model use?", "acceptedAnswer": {"@type": "Answer", "text": "Revenue and costs are monthly down to EBITDA, while cash is calculated on an annual basis."}}, {"@type": "Question", "name": "Does the model cover one unit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It covers a single new unit, with 60 months down to EBITDA and cash flows on an annual basis."}}, {"@type": "Question", "name": "What is the price?", "acceptedAnswer": {"@type": "Answer", "text": "The list price is $59."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://fogliopef.github.io/#organization", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "email": "fogliopef.team@gmail.com", "logo": {"@type": "ImageObject", "url": "https://fogliopef.github.io/favicon-512.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://fogliopef.github.io/#website", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "inLanguage": ["it", "en", "es", "de"], "publisher": {"@id": "https://fogliopef.github.io/#organization"}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fogliopef.github.io/en"}, {"@type": "ListItem", "position": 2, "name": "Financial model for a new franchise unit in Excel", "item": "https://fogliopef.github.io/en/franchise-unit-financial-model"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Financial model for a new franchise unit in Excel", "description": "Franchise unit financial model for Excel and Google Sheets: initial fee, royalties, fit-out, revenue ramp-up, financing, DSCR and franchisee return. $59.", "sku": "franchising-en", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/franchising-en.webp", "offers": {"@type": "Offer", "price": "59", "priceCurrency": "USD", "url": "https://fogliopef.gumroad.com/l/qakikd", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "US"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "US", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which franchise costs are included?", "acceptedAnswer": {"@type": "Answer", "text": "Initial fee, royalties, marketing fund, fixed fee, fit-out and equipment."}}, {"@type": "Question", "name": "What level of detail does the model use?", "acceptedAnswer": {"@type": "Answer", "text": "Revenue and costs are monthly down to EBITDA, while cash is calculated on an annual basis."}}, {"@type": "Question", "name": "Does the model cover one unit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It covers a single new unit, with 60 months down to EBITDA and cash flows on an annual basis."}}, {"@type": "Question", "name": "What is the price?", "acceptedAnswer": {"@type": "Answer", "text": "The list price is $59."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Video of the financial model for a new franchise unit", "description": "Presentation of the FoglioPEF financial model for a new franchise unit, with a sample dashboard in Excel and Google Sheets.", "thumbnailUrl": "https://fogliopef.github.io/video/franchise-en.webp", "uploadDate": "2026-12-29", "duration": "PT43S", "contentUrl": "https://fogliopef.github.io/video/franchise-en.mp4", "embedUrl": "https://fogliopef.github.io/en/franchise-unit-financial-model", "inLanguage": "en"}</script>
 </head>
 <body>
 <a class="skip" data-k="skip" href="#contenuto">Skip to content</a>
@@ -289,7 +303,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <p class="lead">The franchise unit financial model covers a single new unit. Twelve sheets calculate revenue and costs month by month for 60 months, down to EBITDA, then the annual income statement, balance sheet and cash flows from Year 0 to Year 5. Price: $59.</p>
   <p class="price"><strong>$59</strong></p>
   <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/qakikd" target="_blank" rel="noopener noreferrer">Buy · $59<span class="vh"> (opens in a new tab)</span></a><p class="vatnote">When paying by card on Gumroad, EU private customers may have their country&#x27;s VAT added at checkout by Gumroad.</p><p class="paynote">Secure payment on Gumroad</p></div>
-  
+  <section class="video-demo" data-play="Play" data-pause="Pause" data-mute="Mute" data-unmute="Unmute"><h2>See the financial model in action</h2><div class="video-demo-riga"><div class="video-blocco"><div class="video-telaio"><video class="video-demo-media" controls preload="none" playsinline width="720" height="1280" poster="/video/franchise-en.webp" aria-label="Video of the financial model for a new franchise unit"><source src="/video/franchise-en.mp4" type="video/mp4"></video><img class="video-copertina" src="/video/franchise-en.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Cover of the video on the financial model for a new franchise unit"></div><div class="video-comandi"><button class="video-play" type="button" aria-label="Play">Play</button><label class="video-avanzamento"><span class="vh">Progress</span><input type="range" min="0" max="1000" value="0" step="1" aria-label="Progress"></label><button class="video-audio" type="button" aria-label="Mute">Mute</button></div></div><div class="video-demo-testo"><p>The video presents the financial model for a new franchise unit, with the sample dashboard and the sheets that open in Excel and Google Sheets.</p></div></div></section>
   <section><h2>Contract terms: initial fee, royalties and contributions</h2><p>The agreement has a term, an initial franchise fee, royalties and a marketing fund as a percentage of revenue, plus a fixed monthly fee.</p></section><section><h2>Fit-out investment and initial fees</h2><p>Initial investment covers fit-out, equipment, opening inventory, deposits and opening cash, funded with equity and bank debt.</p></section><section><h2>Monthly revenue and costs down to EBITDA, with ramp-up</h2><p>Revenue, variable costs, fees paid to the franchisor, staff and fixed costs run month by month down to EBITDA, with ramp-up and seasonality.</p></section><section><h2>Cash on an annual basis</h2><p>Cash flows, the balance sheet and the cash flow statement stay annual, from Year 0 to Year 5.</p></section><section><h2>Debt schedule and DSCR for the lender</h2><p>The debt schedule uses level payments, with optional early repayment from excess cash. Annual DSCR is compared with the financing covenant.</p></section><section><h2>Franchisee return, scenarios and dashboard</h2><p>Franchisee NPV, IRR, payback and ROI are read from the annual cash flows. Three 5×5 matrices and the dashboard summarise ramp-up, cash and debt.</p></section><section><h2>What the workbook includes</h2><p>Twelve sheets in USD. The file opens in Excel and Google Sheets.</p></section><section><h2>Sample dashboard</h2><figure class="prodotto-figura"><img src="/media/franchising-en.webp" srcset="/media/franchising-en-400.webp 400w, /media/franchising-en-600.webp 600w, /media/franchising-en-800.webp 800w, /media/franchising-en.webp 1200w" sizes="(max-width: 1040px) calc(100vw - 32px), 1008px" width="1200" height="675" loading="lazy" decoding="async" alt="Sample franchise unit financial model dashboard"></figure></section><section><h2>Related models</h2><ul class="guide"><li><a href="/en/restaurant-financial-model">Restaurant financial model ($59)</a></li><li><a href="/en/startup-saas-financial-model-cap-table">Startup and SaaS model ($69)</a></li><li><a href="/en/catalogo">Catalog</a></li></ul></section>
   <section><h2>How to read the results</h2><p>The models are calculation tools: they are not financial, tax or legal advice.</p></section>
   <section class="faq"><h2>Questions</h2><dl><dt>Which franchise costs are included?</dt><dd>Initial fee, royalties, marketing fund, fixed fee, fit-out and equipment.</dd><dt>What level of detail does the model use?</dt><dd>Revenue and costs are monthly down to EBITDA, while cash is calculated on an annual basis.</dd><dt>Does the model cover one unit?</dt><dd>Yes. It covers a single new unit, with 60 months down to EBITDA and cash flows on an annual basis.</dd><dt>What is the price?</dt><dd>The list price is $59.</dd></dl></section>
@@ -314,7 +328,70 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
     <span class="firma-autore" role="img" aria-label="DD"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" d="M4.5 4.5H12A7.5 7.5 0 0 1 12 19.5H4.5Z M4.5 4.5A7.5 7.5 0 0 1 4.5 19.5"/></svg></span>
   </div>
 </footer>
-
+<script>
+(function () {
+  var sezioni = document.querySelectorAll(".video-demo");
+  for (var i = 0; i < sezioni.length; i++) avviaSezione(sezioni[i]);
+  function avviaSezione(sezione) {
+  var video = sezione.querySelector("video");
+  var playBtn = sezione.querySelector(".video-play");
+  var audioBtn = sezione.querySelector(".video-audio");
+  var range = sezione.querySelector(".video-avanzamento input");
+  var copertina = sezione.querySelector(".video-copertina");
+  if (!video || !playBtn || !audioBtn || !range || !copertina) return;
+  var etichettaPlay = sezione.getAttribute("data-play");
+  var etichettaPause = sezione.getAttribute("data-pause");
+  var etichettaMute = sezione.getAttribute("data-mute");
+  var etichettaUnmute = sezione.getAttribute("data-unmute");
+  sezione.classList.add("video-pronto");
+  video.controls = false;
+  video.removeAttribute("poster");
+  function aggiornaPlay() {
+    var testo = video.paused ? etichettaPlay : etichettaPause;
+    playBtn.setAttribute("aria-label", testo);
+    playBtn.textContent = testo;
+  }
+  function aggiornaAudio() {
+    var muto = video.muted || video.volume === 0;
+    var testo = muto ? etichettaUnmute : etichettaMute;
+    audioBtn.setAttribute("aria-label", testo);
+    audioBtn.textContent = testo;
+  }
+  function avvia() {
+    sezione.classList.add("video-avviato");
+    var avvioPlay = video.play();
+    if (avvioPlay && avvioPlay.catch) avvioPlay.catch(function () {});
+  }
+  function alterna() {
+    if (video.paused) avvia();
+    else video.pause();
+  }
+  playBtn.addEventListener("click", alterna);
+  copertina.addEventListener("click", avvia);
+  video.addEventListener("click", alterna);
+  video.addEventListener("play", function () {
+    sezione.classList.add("video-avviato");
+    aggiornaPlay();
+  });
+  video.addEventListener("pause", aggiornaPlay);
+  video.addEventListener("ended", aggiornaPlay);
+  video.addEventListener("timeupdate", function () {
+    if (!video.duration) return;
+    range.value = String(Math.round((video.currentTime / video.duration) * 1000));
+  });
+  range.addEventListener("input", function () {
+    if (!video.duration) return;
+    video.currentTime = (Number(range.value) / 1000) * video.duration;
+  });
+  audioBtn.addEventListener("click", function () {
+    video.muted = !video.muted;
+    aggiornaAudio();
+  });
+  aggiornaPlay();
+  aggiornaAudio();
+  }
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "051a6209891043bdbf6ebce1076b38d0"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

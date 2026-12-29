@@ -83,7 +83,7 @@ main>.wrap{padding-top:20px}
 .grid{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.grid.trio{grid-template-columns:repeat(3,1fr)}}
-.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column}
+.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;scroll-margin-top:80px}
 .card h3{font-size:1.15rem;margin:0 0 8px;line-height:1.3}
 .card p{margin:0 0 10px}
 .price{font-size:18px;margin:0 0 8px}
@@ -180,20 +180,34 @@ footer nav{margin-top:8px}
 .video-blocco{width:min(360px,100%);max-width:100%}
 .video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0b1220;border-radius:12px;overflow:hidden;border:1px solid var(--l)}
 .video-telaio video,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;background:#0b1220}
-.video-copertina,.video-avvio,.video-comandi{display:none}
-.video-pronto .video-copertina{display:block;position:absolute;inset:0}
-.video-pronto .video-avvio{display:flex;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#0B5CADe6;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
-.video-pronto .video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
-.video-pronto.video-avviato .video-copertina,.video-pronto.video-avviato .video-avvio{display:none}
-.video-pronto .video-comandi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;width:100%}
-.video-comandi button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer}
-.video-avanzamento{flex:1 1 120px;min-width:0;display:flex;align-items:center;min-height:44px}
+.video-copertina,.video-comandi{display:none}
+.video-pronto .video-copertina{display:block;position:absolute;inset:0;cursor:pointer}
+.video-pronto.video-avviato .video-copertina{display:none}
+.video-pronto .video-comandi{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;margin-top:8px;width:100%}
+.video-comandi button{min-width:44px;min-height:44px;padding:8px 8px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.video-comandi .video-play{background:var(--b);border-color:var(--b);color:#fff}
+.video-comandi .video-play:hover{background:var(--bd);border-color:var(--bd);color:#fff}
+.video-avanzamento{flex:1 1 56px;min-width:44px;display:flex;align-items:center;min-height:44px}
 .video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
 .video-demo-testo{min-width:0;flex:1 1 auto}
 .video-demo-testo p{margin:0}
+.card[data-video]{grid-column:1/-1}
+.card-video-riga{display:flex;flex-direction:column;gap:16px}
+.card-corpo{min-width:0}
+.card[data-video] .card-art{width:100%;max-width:560px;height:auto;margin:0 0 12px}
+.card[data-video] .video-demo{margin:0}
+.card[data-video] .video-demo h2{font-size:1.05rem;margin:0 0 8px}
+.card[data-video] .video-blocco{width:min(300px,100%)}
+@media(min-width:700px){
+ .card-video-riga{flex-direction:row;align-items:flex-start;gap:20px}
+ .card-corpo{flex:1 1 auto}
+ .card[data-video] .video-blocco{flex:0 0 270px;width:270px}
+}
 @media(min-width:860px){
  .video-demo-riga{flex-direction:row;align-items:flex-start;gap:28px}
  .video-blocco{flex:0 0 340px;width:340px}
+ .card-video-riga{gap:24px}
+ .card[data-video] .video-blocco{flex:0 0 300px;width:300px}
 }
 .hero .lead{font-size:1.05rem;max-width:40rem}
 .hero-grid{display:grid;gap:22px;align-items:center}
@@ -269,7 +283,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fogliopef.github.io/og-es.png">
 <meta name="twitter:image:alt" content="Modelos Excel para decidir con los números">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://fogliopef.github.io/#organization", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "email": "fogliopef.team@gmail.com", "logo": {"@type": "ImageObject", "url": "https://fogliopef.github.io/favicon-512.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://fogliopef.github.io/#website", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "inLanguage": ["it", "en", "es", "de"], "publisher": {"@id": "https://fogliopef.github.io/#organization"}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://fogliopef.github.io/es"}, {"@type": "ListItem", "position": 2, "name": "Catálogo de modelos Excel FoglioPEF", "item": "https://fogliopef.github.io/es/catalogo"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://fogliopef.github.io/#organization", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "email": "fogliopef.team@gmail.com", "logo": {"@type": "ImageObject", "url": "https://fogliopef.github.io/favicon-512.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://fogliopef.github.io/#website", "name": "FoglioPEF", "url": "https://fogliopef.github.io/", "inLanguage": ["it", "en", "es", "de"], "publisher": {"@id": "https://fogliopef.github.io/#organization"}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://fogliopef.github.io/es"}, {"@type": "ListItem", "position": 2, "name": "Catálogo de modelos Excel FoglioPEF", "item": "https://fogliopef.github.io/es/catalogo"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Vídeo de Rental Analyzer para el análisis de alquileres", "description": "Presentación de FoglioPEF Rental Analyzer: hasta 5 inmuebles, alquiler de larga o corta estancia y resumen de cartera en Excel y Google Sheets.", "thumbnailUrl": "https://fogliopef.github.io/video/rental-analyzer-es.webp", "uploadDate": "2026-12-29", "duration": "PT38S", "contentUrl": "https://fogliopef.github.io/video/rental-analyzer-es.mp4", "embedUrl": "https://fogliopef.github.io/es/catalogo", "inLanguage": "es"}</script>
 </head>
 <body>
 <a class="skip" data-k="skip" href="#contenuto">Saltar al contenido</a>
@@ -293,81 +307,33 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <div class="note"><p>Los precios de las ediciones en español son de lista, en euros. La edición en inglés de los paquetes publicados solo en inglés está en dólares. <a href="https://fogliopef.gumroad.com" target="_blank" rel="noopener noreferrer">fogliopef.gumroad.com.<span class="vh"> (se abre en una pestaña nueva)</span></a></p><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p></div>
   <section class="previews"><h2>Vista previa de las hojas</h2><div class="picked-grid"><figure><img class="sheet" src="/media/sheet-budget-es.webp" srcset="/media/sheet-budget-es-400.webp 400w, /media/sheet-budget-es-600.webp 600w, /media/sheet-budget-es-800.webp 800w, /media/sheet-budget-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="1739" loading="lazy" decoding="async" alt="Captura de la hoja Excel del presupuesto mensual, con los datos de ejemplo del archivo"><figcaption>Presupuesto mensual, datos de ejemplo del archivo</figcaption></figure><figure><img class="sheet" src="/media/sheet-property-es.webp" srcset="/media/sheet-property-es-400.webp 400w, /media/sheet-property-es-600.webp 600w, /media/sheet-property-es-800.webp 800w, /media/sheet-property-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="1025" loading="lazy" decoding="async" alt="Captura de la hoja Excel de análisis de un inmueble, con los datos de ejemplo del archivo"><figcaption>Análisis de un inmueble, datos de ejemplo del archivo</figcaption></figure><figure><img class="sheet" src="/media/sheet-plan-es.webp" srcset="/media/sheet-plan-es-400.webp 400w, /media/sheet-plan-es-600.webp 600w, /media/sheet-plan-es-800.webp 800w, /media/sheet-plan-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="726" loading="lazy" decoding="async" alt="Captura de la hoja Excel de resultados de una promoción, con los datos de ejemplo del archivo"><figcaption>Resultados de una promoción, datos de ejemplo del archivo</figcaption></figure></div></section>
   <div class="filtri"><div class="chipbar" role="radiogroup" aria-label="Filtros del catálogo"><label class="chip"><input type="radio" name="filtro" id="filtro-tutti" checked>Todos</label><label class="chip"><input type="radio" name="filtro" id="filtro-gratuiti">Gratuitos</label><label class="chip"><input type="radio" name="filtro" id="filtro-immobiliare">Inmobiliario</label><label class="chip"><input type="radio" name="filtro" id="filtro-budget">Presupuesto y caja</label></div><section class="sez"><h2>Gratuitos</h2><div class="grid"><article class="card" id="free-budget-es" data-cat="budget gratuiti">
-  <img class="card-art" src="/media/card-free-budget-es.webp" width="600" height="420" loading="lazy" decoding="async" alt="Captura de la hoja Excel del presupuesto mensual">
-  <h3 class="corto">Presupuesto mensual</h3>
-  <h3 class="lungo">FoglioPEF Presupuesto Mensual Gratuito — plantilla Excel con fórmulas visibles</h3>
-  <p class="desc">Excel gratuito para el presupuesto mensual: previsto frente a real, saldo y tasa de ahorro. Es la hoja de presupuesto del FoglioPEF Pack Base.</p>
-  
-  <p class="price free"><strong>Gratis (paga lo que quieras)</strong></p>
-  <div class="buy"><a class="btn ghost" href="https://fogliopef.gumroad.com/l/free-budget-es" target="_blank" rel="noopener noreferrer">Descarga gratis<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="paynote">Pago seguro en Gumroad</p></div>
+  <img class="card-art" src="/media/card-free-budget-es.webp" width="600" height="420" loading="lazy" decoding="async" alt="Captura de la hoja Excel del presupuesto mensual"><h3 class="corto">Presupuesto mensual</h3><h3 class="lungo">FoglioPEF Presupuesto Mensual Gratuito — plantilla Excel con fórmulas visibles</h3><p class="desc">Excel gratuito para el presupuesto mensual: previsto frente a real, saldo y tasa de ahorro. Es la hoja de presupuesto del FoglioPEF Pack Base.</p><p class="price free"><strong>Gratis (paga lo que quieras)</strong></p><div class="buy"><a class="btn ghost" href="https://fogliopef.gumroad.com/l/free-budget-es" target="_blank" rel="noopener noreferrer">Descarga gratis<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="paynote">Pago seguro en Gumroad</p></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Presupuesto Mensual Gratuito — plantilla Excel con fórmulas visibles", "description": "Excel gratuito para el presupuesto mensual: previsto frente a real, saldo y tasa de ahorro. Es la hoja de presupuesto del FoglioPEF Pack Base.", "sku": "free-budget-es", "url": "https://fogliopef.github.io/es/catalogo#free-budget-es", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-free-budget-es.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "url": "https://fogliopef.gumroad.com/l/free-budget-es", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "EUR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article></div></section><section class="sez"><h2>Modelos y kits</h2><div class="grid"><article class="card" id="patrimonio-fire-es" data-cat="budget">
-  <img class="card-art" src="/media/card-patrimonio-fire-es.webp" width="600" height="243" loading="lazy" decoding="async" alt="Captura de la hoja Excel de patrimonio y FIRE">
-  <h3 class="corto">Patrimonio y FIRE</h3>
-  <h3 class="lungo">FoglioPEF Patrimonio Neto · FIRE · Plan de Deudas (ES)</h3>
-  <p class="desc">El paso siguiente a tu presupuesto mensual. Mira tu patrimonio neto mes a mes, calcula un escenario FIRE (independencia financiera) con la tasa de retiro y la rentabilidad que tú eliges, y compara estrategias de salida de deudas lado a lado.</p>
-  
-  <p class="price"><strong>15 €</strong></p>
-  <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/patrimonio-fire-es" target="_blank" rel="noopener noreferrer">Comprar · 15 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
+  <img class="card-art" src="/media/card-patrimonio-fire-es.webp" width="600" height="243" loading="lazy" decoding="async" alt="Captura de la hoja Excel de patrimonio y FIRE"><h3 class="corto">Patrimonio y FIRE</h3><h3 class="lungo">FoglioPEF Patrimonio Neto · FIRE · Plan de Deudas (ES)</h3><p class="desc">El paso siguiente a tu presupuesto mensual. Mira tu patrimonio neto mes a mes, calcula un escenario FIRE (independencia financiera) con la tasa de retiro y la rentabilidad que tú eliges, y compara estrategias de salida de deudas lado a lado.</p><p class="price"><strong>15 €</strong></p><div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/patrimonio-fire-es" target="_blank" rel="noopener noreferrer">Comprar · 15 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Patrimonio Neto · FIRE · Plan de Deudas (ES)", "description": "El paso siguiente a tu presupuesto mensual. Mira tu patrimonio neto mes a mes, calcula un escenario FIRE (independencia financiera) con la tasa de retiro y la rentabilidad que tú eliges, y compara estrategias de salida de deudas lado a lado.", "sku": "patrimonio-fire-es", "url": "https://fogliopef.github.io/es/catalogo#patrimonio-fire-es", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-patrimonio-fire-es.webp", "offers": {"@type": "Offer", "price": "15", "priceCurrency": "EUR", "url": "https://fogliopef.gumroad.com/l/patrimonio-fire-es", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "EUR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article>
 <article class="card" id="pack-base-es" data-cat="budget immobiliare">
-  <img class="card-art" src="/media/card-pack-base-es.webp" width="600" height="420" loading="lazy" decoding="async" alt="Captura de la hoja Excel del Pack Base, análisis de un inmueble">
-  <h3 class="corto"><a href="/es/calculadora-rentabilidad-alquiler">Pack Base</a></h3>
-  <h3 class="lungo"><a href="/es/calculadora-rentabilidad-alquiler">FoglioPEF Pack Base — Presupuesto mensual, flujo de caja a 12 meses y análisis de un inmueble (Excel)</a></h3>
-  <p class="desc">Tres herramientas Excel con fórmulas visibles en un solo archivo: presupuesto mensual, flujo de caja a 12 meses y análisis de un inmueble con Cap Rate, Cash-on-Cash, VAN y TIR.</p>
-  
-  <p class="price"><strong>24 €</strong></p>
-  <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/pack-base-es" target="_blank" rel="noopener noreferrer">Comprar · 24 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
+  <img class="card-art" src="/media/card-pack-base-es.webp" width="600" height="420" loading="lazy" decoding="async" alt="Captura de la hoja Excel del Pack Base, análisis de un inmueble"><h3 class="corto"><a href="/es/calculadora-rentabilidad-alquiler">Pack Base</a></h3><h3 class="lungo"><a href="/es/calculadora-rentabilidad-alquiler">FoglioPEF Pack Base — Presupuesto mensual, flujo de caja a 12 meses y análisis de un inmueble (Excel)</a></h3><p class="desc">Tres herramientas Excel con fórmulas visibles en un solo archivo: presupuesto mensual, flujo de caja a 12 meses y análisis de un inmueble con Cap Rate, Cash-on-Cash, VAN y TIR.</p><p class="price"><strong>24 €</strong></p><div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/pack-base-es" target="_blank" rel="noopener noreferrer">Comprar · 24 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Pack Base — Presupuesto mensual, flujo de caja a 12 meses y análisis de un inmueble (Excel)", "description": "Tres herramientas Excel con fórmulas visibles en un solo archivo: presupuesto mensual, flujo de caja a 12 meses y análisis de un inmueble con Cap Rate, Cash-on-Cash, VAN y TIR.", "sku": "pack-base-es", "url": "https://fogliopef.github.io/es/calculadora-rentabilidad-alquiler", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-pack-base-es.webp", "offers": {"@type": "Offer", "price": "24", "priceCurrency": "EUR", "url": "https://fogliopef.gumroad.com/l/pack-base-es", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "EUR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article>
 <article class="card" id="pack-pro-es" data-cat="immobiliare">
-  <img class="card-art" src="/media/card-pack-pro-es.webp" width="600" height="363" loading="lazy" decoding="async" alt="Captura de la hoja Excel del Pack Pro, resultados del plan">
-  <h3 class="corto"><a href="/es/promocion-inmobiliaria-excel">Pack Pro</a></h3>
-  <h3 class="lungo"><a href="/es/promocion-inmobiliaria-excel">FoglioPEF Pack Pro — Promoción Inmobiliaria (ES) v1.0.2</a></h3>
-  <p class="desc">Un estudio de viabilidad con fórmulas visibles para promociones residenciales pequeñas: compra, obra y venta, con préstamo promotor y tablas de sensibilidad, en un único libro con las fórmulas a la vista.</p>
-  
-  <p class="price"><strong>69 €</strong></p>
-  <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/pack-pro-es" target="_blank" rel="noopener noreferrer">Comprar · 69 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
+  <img class="card-art" src="/media/card-pack-pro-es.webp" width="600" height="363" loading="lazy" decoding="async" alt="Captura de la hoja Excel del Pack Pro, resultados del plan"><h3 class="corto"><a href="/es/promocion-inmobiliaria-excel">Pack Pro</a></h3><h3 class="lungo"><a href="/es/promocion-inmobiliaria-excel">FoglioPEF Pack Pro — Promoción Inmobiliaria (ES) v1.0.2</a></h3><p class="desc">Un estudio de viabilidad con fórmulas visibles para promociones residenciales pequeñas: compra, obra y venta, con préstamo promotor y tablas de sensibilidad, en un único libro con las fórmulas a la vista.</p><p class="price"><strong>69 €</strong></p><div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/pack-pro-es" target="_blank" rel="noopener noreferrer">Comprar · 69 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Pack Pro — Promoción Inmobiliaria (ES) v1.0.2", "description": "Un estudio de viabilidad con fórmulas visibles para promociones residenciales pequeñas: compra, obra y venta, con préstamo promotor y tablas de sensibilidad, en un único libro con las fórmulas a la vista.", "sku": "pack-pro-es", "url": "https://fogliopef.github.io/es/promocion-inmobiliaria-excel", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-pack-pro-es.webp", "offers": {"@type": "Offer", "price": "69", "priceCurrency": "EUR", "url": "https://fogliopef.gumroad.com/l/pack-pro-es", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "EUR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article>
 <article class="card" id="value-add-pack-es" data-cat="immobiliare">
-  <img class="card-art" src="/media/card-value-add-pack-es.webp" width="600" height="420" loading="lazy" decoding="async" alt="Captura de la hoja Excel de compraventa con reforma">
-  <h3 class="corto">Value-Add</h3>
-  <h3 class="lungo">FoglioPEF Value-Add Pack — Fix &amp; Flip + BRRRR (ES) v1.0.2</h3>
-  <p class="desc">Analiza una compraventa con reforma (fix &amp; flip) o una operación BRRRR: beneficio, TIR, oferta máxima, refinanciación y sensibilidad.</p>
-  
-  <p class="price"><strong>29 €</strong></p>
-  <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/value-add-pack-es" target="_blank" rel="noopener noreferrer">Comprar · 29 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
+  <img class="card-art" src="/media/card-value-add-pack-es.webp" width="600" height="420" loading="lazy" decoding="async" alt="Captura de la hoja Excel de compraventa con reforma"><h3 class="corto">Value-Add</h3><h3 class="lungo">FoglioPEF Value-Add Pack — Fix &amp; Flip + BRRRR (ES) v1.0.2</h3><p class="desc">Analiza una compraventa con reforma (fix &amp; flip) o una operación BRRRR: beneficio, TIR, oferta máxima, refinanciación y sensibilidad.</p><p class="price"><strong>29 €</strong></p><div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/value-add-pack-es" target="_blank" rel="noopener noreferrer">Comprar · 29 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Value-Add Pack — Fix & Flip + BRRRR (ES) v1.0.2", "description": "Analiza una compraventa con reforma (fix & flip) o una operación BRRRR: beneficio, TIR, oferta máxima, refinanciación y sensibilidad.", "sku": "value-add-pack-es", "url": "https://fogliopef.github.io/es/catalogo#value-add-pack-es", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-value-add-pack-es.webp", "offers": {"@type": "Offer", "price": "29", "priceCurrency": "EUR", "url": "https://fogliopef.gumroad.com/l/value-add-pack-es", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "EUR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article>
-<article class="card" id="rental-analyzer-es" data-cat="immobiliare">
-  <img class="card-art" src="/media/card-rental-analyzer-es.webp" width="600" height="284" loading="lazy" decoding="async" alt="Captura de la hoja Excel de alquileres, comparación de inmuebles">
-  <h3 class="corto">Rental Analyzer</h3>
-  <h3 class="lungo">FoglioPEF Rental Analyzer (Excel) | Análisis de alquileres: varios inmuebles, corta estancia y cartera</h3>
-  <p class="desc">Modelo Excel con fórmulas visibles para propietarios y anfitriones: hasta 5 inmuebles uno al lado del otro, alquiler de larga o de corta estancia, proyección a 10 años, resumen de cartera, TIR y VAN con tus propios datos.</p>
-  
-  <p class="price"><strong>39 €</strong></p>
-  <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/rental-analyzer-es" target="_blank" rel="noopener noreferrer">Comprar · 39 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
+<article class="card" id="rental-analyzer-es" data-cat="immobiliare" data-video="catalogo">
+  <div class="card-video-riga"><div class="card-corpo"><img class="card-art" src="/media/card-rental-analyzer-es.webp" width="600" height="284" loading="lazy" decoding="async" alt="Captura de la hoja Excel de alquileres, comparación de inmuebles"><h3 class="corto">Rental Analyzer</h3><h3 class="lungo">FoglioPEF Rental Analyzer (Excel) | Análisis de alquileres: varios inmuebles, corta estancia y cartera</h3><p class="desc">Modelo Excel con fórmulas visibles para propietarios y anfitriones: hasta 5 inmuebles uno al lado del otro, alquiler de larga o de corta estancia, proyección a 10 años, resumen de cartera, TIR y VAN con tus propios datos.</p><p class="price"><strong>39 €</strong></p><div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/rental-analyzer-es" target="_blank" rel="noopener noreferrer">Comprar · 39 €<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div></div><section class="video-demo" data-play="Reproducir" data-pause="Pausa" data-mute="Silenciar" data-unmute="Activar audio"><h2>Vídeo de Rental Analyzer</h2><div class="video-demo-riga"><div class="video-blocco"><div class="video-telaio"><video class="video-demo-media" controls preload="none" playsinline width="720" height="1280" poster="/video/rental-analyzer-es.webp" aria-label="Vídeo de Rental Analyzer para el análisis de alquileres"><source src="/video/rental-analyzer-es.mp4" type="video/mp4"></video><img class="video-copertina" src="/video/rental-analyzer-es.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Portada del vídeo de Rental Analyzer para el análisis de alquileres"></div><div class="video-comandi"><button class="video-play" type="button" aria-label="Reproducir">Reproducir</button><label class="video-avanzamento"><span class="vh">Progreso</span><input type="range" min="0" max="1000" value="0" step="1" aria-label="Progreso"></label><button class="video-audio" type="button" aria-label="Silenciar">Silenciar</button></div></div></div></section></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Rental Analyzer (Excel) | Análisis de alquileres: varios inmuebles, corta estancia y cartera", "description": "Modelo Excel con fórmulas visibles para propietarios y anfitriones: hasta 5 inmuebles uno al lado del otro, alquiler de larga o de corta estancia, proyección a 10 años, resumen de cartera, TIR y VAN con tus propios datos.", "sku": "rental-analyzer-es", "url": "https://fogliopef.github.io/es/catalogo#rental-analyzer-es", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-rental-analyzer-es.webp", "offers": {"@type": "Offer", "price": "39", "priceCurrency": "EUR", "url": "https://fogliopef.gumroad.com/l/rental-analyzer-es", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "EUR"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article></div></section><section class="sez"><h2>Paquetes</h2><div class="grid"><article class="card" id="bundle-immobiliare-en" data-cat="immobiliare">
-  <img class="card-art" src="/media/card-bundle-immobiliare-en.webp" width="600" height="375" loading="lazy" decoding="async" alt="Capturas de las hojas Excel de alquileres y reforma incluidas en el lote">
-  <h3 class="corto">Paquete inmobiliario</h3>
-  <h3 class="lungo">FoglioPEF Paquete inmobiliario — Rental Analyzer y Value-Add (Excel)</h3>
-  <p class="desc">Dos libros Excel de FoglioPEF para quien alquila y para quien reforma: analiza los alquileres de una cartera pequeña y examina operaciones de reforma antes de decidir.</p>
-  <p class="fine">(edición en inglés)</p><p class="fine">Precio en dólares estadounidenses (USD).</p>
-  <p class="price"><strong>$59</strong></p>
-  <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/bundle-immobiliare-en" target="_blank" rel="noopener noreferrer">EE. UU. (USD)<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
+  <img class="card-art" src="/media/card-bundle-immobiliare-en.webp" width="600" height="375" loading="lazy" decoding="async" alt="Capturas de las hojas Excel de alquileres y reforma incluidas en el lote"><h3 class="corto">Paquete inmobiliario</h3><h3 class="lungo">FoglioPEF Paquete inmobiliario — Rental Analyzer y Value-Add (Excel)</h3><p class="desc">Dos libros Excel de FoglioPEF para quien alquila y para quien reforma: analiza los alquileres de una cartera pequeña y examina operaciones de reforma antes de decidir.</p><p class="fine">(edición en inglés)</p><p class="fine">Precio en dólares estadounidenses (USD).</p><p class="price"><strong>$59</strong></p><div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/bundle-immobiliare-en" target="_blank" rel="noopener noreferrer">EE. UU. (USD)<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Paquete inmobiliario — Rental Analyzer y Value-Add (Excel)", "description": "Dos libros Excel de FoglioPEF para quien alquila y para quien reforma: analiza los alquileres de una cartera pequeña y examina operaciones de reforma antes de decidir.", "sku": "bundle-immobiliare-en", "url": "https://fogliopef.github.io/es/catalogo#bundle-immobiliare-en", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-bundle-immobiliare-en.webp", "offers": {"@type": "Offer", "price": "59", "priceCurrency": "USD", "url": "https://fogliopef.gumroad.com/l/bundle-immobiliare-en", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article>
 <article class="card" id="bundle-sviluppo-en" data-cat="immobiliare">
-  <img class="card-art" src="/media/card-bundle-sviluppo-en.webp" width="600" height="375" loading="lazy" decoding="async" alt="Capturas de las hojas Excel de promoción, obra y reparto incluidas en el lote">
-  <h3 class="corto">Paquete de desarrollo</h3>
-  <h3 class="lungo">FoglioPEF Paquete de desarrollo — Pack Pro, presupuesto de obra y reparto entre socios (Excel)</h3>
-  <p class="desc">Tres libros Excel de FoglioPEF que siguen una promoción desde el estudio de viabilidad hasta la obra y el reparto del beneficio entre socios.</p>
-  <p class="fine">(edición en inglés)</p><p class="fine">Precio en dólares estadounidenses (USD).</p>
-  <p class="price"><strong>$129</strong></p>
-  <div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/bundle-sviluppo-en" target="_blank" rel="noopener noreferrer">EE. UU. (USD)<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
+  <img class="card-art" src="/media/card-bundle-sviluppo-en.webp" width="600" height="375" loading="lazy" decoding="async" alt="Capturas de las hojas Excel de promoción, obra y reparto incluidas en el lote"><h3 class="corto">Paquete de desarrollo</h3><h3 class="lungo">FoglioPEF Paquete de desarrollo — Pack Pro, presupuesto de obra y reparto entre socios (Excel)</h3><p class="desc">Tres libros Excel de FoglioPEF que siguen una promoción desde el estudio de viabilidad hasta la obra y el reparto del beneficio entre socios.</p><p class="fine">(edición en inglés)</p><p class="fine">Precio en dólares estadounidenses (USD).</p><p class="price"><strong>$129</strong></p><div class="buy"><a class="btn" href="https://fogliopef.gumroad.com/l/bundle-sviluppo-en" target="_blank" rel="noopener noreferrer">EE. UU. (USD)<span class="vh"> (se abre en una pestaña nueva)</span></a><p class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</p><p class="paynote">Pago seguro en Gumroad</p></div>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "FoglioPEF Paquete de desarrollo — Pack Pro, presupuesto de obra y reparto entre socios (Excel)", "description": "Tres libros Excel de FoglioPEF que siguen una promoción desde el estudio de viabilidad hasta la obra y el reparto del beneficio entre socios.", "sku": "bundle-sviluppo-en", "url": "https://fogliopef.github.io/es/catalogo#bundle-sviluppo-en", "brand": {"@type": "Brand", "name": "FoglioPEF"}, "image": "https://fogliopef.github.io/media/card-bundle-sviluppo-en.webp", "offers": {"@type": "Offer", "price": "129", "priceCurrency": "USD", "url": "https://fogliopef.gumroad.com/l/bundle-sviluppo-en", "availability": "https://schema.org/InStock", "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "ES"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}}, "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "ES", "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}}</script>
 </article></div></section></div>
   <p>Para un caso distinto del catálogo está la página A medida. <a href="/es/su-misura">A medida</a>.</p>
@@ -390,7 +356,70 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
     <span class="firma-autore" role="img" aria-label="DD"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" d="M4.5 4.5H12A7.5 7.5 0 0 1 12 19.5H4.5Z M4.5 4.5A7.5 7.5 0 0 1 4.5 19.5"/></svg></span>
   </div>
 </footer>
-
+<script>
+(function () {
+  var sezioni = document.querySelectorAll(".video-demo");
+  for (var i = 0; i < sezioni.length; i++) avviaSezione(sezioni[i]);
+  function avviaSezione(sezione) {
+  var video = sezione.querySelector("video");
+  var playBtn = sezione.querySelector(".video-play");
+  var audioBtn = sezione.querySelector(".video-audio");
+  var range = sezione.querySelector(".video-avanzamento input");
+  var copertina = sezione.querySelector(".video-copertina");
+  if (!video || !playBtn || !audioBtn || !range || !copertina) return;
+  var etichettaPlay = sezione.getAttribute("data-play");
+  var etichettaPause = sezione.getAttribute("data-pause");
+  var etichettaMute = sezione.getAttribute("data-mute");
+  var etichettaUnmute = sezione.getAttribute("data-unmute");
+  sezione.classList.add("video-pronto");
+  video.controls = false;
+  video.removeAttribute("poster");
+  function aggiornaPlay() {
+    var testo = video.paused ? etichettaPlay : etichettaPause;
+    playBtn.setAttribute("aria-label", testo);
+    playBtn.textContent = testo;
+  }
+  function aggiornaAudio() {
+    var muto = video.muted || video.volume === 0;
+    var testo = muto ? etichettaUnmute : etichettaMute;
+    audioBtn.setAttribute("aria-label", testo);
+    audioBtn.textContent = testo;
+  }
+  function avvia() {
+    sezione.classList.add("video-avviato");
+    var avvioPlay = video.play();
+    if (avvioPlay && avvioPlay.catch) avvioPlay.catch(function () {});
+  }
+  function alterna() {
+    if (video.paused) avvia();
+    else video.pause();
+  }
+  playBtn.addEventListener("click", alterna);
+  copertina.addEventListener("click", avvia);
+  video.addEventListener("click", alterna);
+  video.addEventListener("play", function () {
+    sezione.classList.add("video-avviato");
+    aggiornaPlay();
+  });
+  video.addEventListener("pause", aggiornaPlay);
+  video.addEventListener("ended", aggiornaPlay);
+  video.addEventListener("timeupdate", function () {
+    if (!video.duration) return;
+    range.value = String(Math.round((video.currentTime / video.duration) * 1000));
+  });
+  range.addEventListener("input", function () {
+    if (!video.duration) return;
+    video.currentTime = (Number(range.value) / 1000) * video.duration;
+  });
+  audioBtn.addEventListener("click", function () {
+    video.muted = !video.muted;
+    aggiornaAudio();
+  });
+  aggiornaPlay();
+  aggiornaAudio();
+  }
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "051a6209891043bdbf6ebce1076b38d0"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
