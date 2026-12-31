@@ -36,7 +36,7 @@ a:hover{color:var(--bd)}
 .skip{position:absolute;left:8px;top:8px;transform:translateY(-160%);background:#fff;color:var(--t);padding:10px 12px;z-index:20;border-radius:8px;font-weight:700}
 .skip:focus{transform:none}
 .vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.wrap{max-width:1040px;margin:auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.wrap{max-width:1040px;margin:auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));container-type:inline-size}
 header .wrap{max-width:1180px}
 header.top{background:#fff;border-bottom:1px solid var(--l);position:sticky;top:0;z-index:5}
 .bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px;position:relative}
@@ -79,11 +79,11 @@ details.menu nav ul{flex-direction:column}
 main{padding:0 0 40px}
 main:focus{outline:none}
 main>.wrap{padding-top:20px}
-.note{background:#fff8e6;border:1px solid #9A7020;border-radius:10px;padding:12px 14px;margin:16px 0}
+.note{background:#fff8e6;border:1px solid #9A7020;border-radius:10px;padding:12px 14px;margin:16px 0;container-type:inline-size}
 .grid{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.grid.trio{grid-template-columns:repeat(3,1fr)}}
-.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;scroll-margin-top:80px}
+.card{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;scroll-margin-top:80px;container-type:inline-size}
 .card h3{font-size:1.15rem;margin:0 0 8px;line-height:1.3}
 .card p{margin:0 0 10px}
 .price{font-size:18px;margin:0 0 8px}
@@ -100,9 +100,9 @@ main>.wrap{padding-top:20px}
 .btn.ghost:hover{background:#e8f0fb;color:var(--bd)}
 .hero .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 .hero .btn.ghost:hover{background:#fff;color:var(--bd)}
-.fpef{background:#f5f9ff;border:2px solid var(--b);border-radius:14px;padding:16px 18px;margin:22px 0}
+.fpef{background:#f5f9ff;border:2px solid var(--b);border-radius:14px;padding:16px 18px;margin:22px 0;container-type:inline-size}
 .fpef h2,.offer h2,.offer h3{margin-top:0}
-.box{background:#fff;border:1px solid var(--l);border-radius:14px;padding:18px}
+.box{background:#fff;border:1px solid var(--l);border-radius:14px;padding:18px;container-type:inline-size}
 .offers{display:grid;gap:12px;margin:12px 0}
 @media(min-width:800px){.offers{grid-template-columns:repeat(3,1fr);align-items:stretch}}
 .offer{border:2px solid #5c6b82;border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;text-align:center;min-height:120px}
@@ -136,7 +136,7 @@ footer nav{margin-top:8px}
 .disclaimer{color:var(--m);font-size:15px;margin:14px 0 0}
 .picked-grid{display:grid;gap:14px}
 @media(min-width:800px){.picked-grid{grid-template-columns:repeat(3,1fr)}}
-.picked article{background:#fff;border:1px solid var(--l);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.picked article{background:#fff;border:1px solid var(--l);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;container-type:inline-size}
 .shot{display:block;width:100%;height:148px;object-fit:cover;object-position:left top;border-radius:10px;border:1px solid var(--l);background:#fff}
 .price.free strong{font-size:1.25rem}
 .paynote{color:var(--m);font-size:13px;margin:6px 0 0}
@@ -155,7 +155,7 @@ footer nav{margin-top:8px}
 .filtri:has(#filtro-immobiliare:checked) .sez:not(:has(.card[data-cat~="immobiliare"])),
 .filtri:has(#filtro-budget:checked) .sez:not(:has(.card[data-cat~="budget"])){display:none}
 .card h3.corto{display:none}
-.offer{align-items:stretch;text-align:left;justify-content:flex-start;min-height:0;display:flex;flex-direction:column}
+.offer{align-items:stretch;text-align:left;justify-content:flex-start;min-height:0;display:flex;flex-direction:column;container-type:inline-size}
 .offer > p:last-child{margin-top:auto;display:flex;flex-direction:column;gap:8px}
 .offer .btn{width:100%}
 .offer .price{text-align:center}
@@ -191,11 +191,11 @@ footer nav{margin-top:8px}
 .video-comandi .video-play:hover{background:var(--bd);border-color:var(--bd);color:#fff}
 .video-avanzamento{flex:1 1 56px;min-width:44px;display:flex;align-items:center;min-height:44px}
 .video-avanzamento input{width:100%;min-height:44px;accent-color:var(--b)}
-.video-demo-testo{min-width:0;flex:1 1 auto}
+.video-demo-testo{min-width:0;flex:1 1 auto;container-type:inline-size}
 .video-demo-testo p{margin:0}
 .card[data-video]{grid-column:1/-1}
 .card-video-riga{display:flex;flex-direction:column;gap:16px}
-.card-corpo{min-width:0}
+.card-corpo{min-width:0;container-type:inline-size}
 .card[data-video] .card-art{width:100%;max-width:560px;height:auto;margin:0 0 12px}
 .card[data-video] .video-demo{margin:0}
 .card[data-video] .video-demo h2{font-size:1.05rem;margin:0 0 8px}
@@ -227,12 +227,19 @@ footer nav{margin-top:8px}
 .sheet{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
 .offer .sheet{margin:0 0 4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
-.card p,.offer p,.picked p,p.price,p.fine,p.paynote,p.etsy{text-align:left;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
-.card p.desc,.card p.vatnote,p.vatnote,.vatnote{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
+.hero-copy,.buy{container-type:inline-size}
+.tok{overflow-wrap:break-word}
+main p,footer p,.vatnote{text-align:left;text-wrap:pretty;word-spacing:normal;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
+p.price,p.etsy,p.fine,p.disclaimer,p.marca-footer,figcaption{text-align:left;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
+@container(min-width:432px){
+ main p,footer p,.vatnote{text-align:justify;text-wrap:pretty;word-spacing:normal;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
+ main p.price,main p.etsy,main p.fine,main p.disclaimer,main p.breve,main p:has(> .btn),main p:has(> a.btn),footer p.marca-footer,footer p[data-k="disclaimer"],footer p.breve,figcaption{text-align:left;text-wrap:pretty;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
+}
+.card p.desc{text-align:left;text-wrap:pretty;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}
 @media(max-width:859px){
  .paynote,.vatnote,.etsy,.previews figcaption{font-size:16px}
- main a:not(.btn){display:inline-block;max-width:100%;min-height:44px;padding-block:8px;overflow-wrap:anywhere;vertical-align:middle}
+ main a:not(.btn){display:inline;max-width:100%;overflow-wrap:break-word;vertical-align:baseline}
+ main a:not(.btn) .tok{overflow-wrap:break-word}
 }
 .calc,.calc-grid,.calc-risultati,.calc-tabella,.calc-grafico,.calc-campi,.calc-invito{min-width:0;max-width:100%}
 .calc-invito{margin:22px 0}
@@ -242,6 +249,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 @media(min-width:860px){.calc-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}}
 .calc-campi label,.calc-anni label{display:flex;flex-direction:column;gap:6px;font-weight:700;margin:0 0 12px}
 .calc-campi input,.calc-campi select,.calc-anni input{min-height:44px;padding:8px 10px;border:1px solid #5c6b82;border-radius:8px;font:inherit;color:var(--t);background:#fff;width:100%;max-width:100%}
+.calc-campi .chip input{width:1px;max-width:1px;min-height:0;height:1px;padding:0;border:0}
 .calc-scelta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;border:0;padding:0;min-width:0}
 .calc-scelta legend{font-weight:700;margin:0 0 8px;padding:0}
 .calc-anni{display:grid;gap:8px;grid-template-columns:1fr}
@@ -252,8 +260,8 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 .calc-kpi strong{display:block;font-size:1.25rem;color:var(--b);line-height:1.2;margin-top:4px}
 .calc-kpi span{color:var(--m);font-size:14px;font-weight:700}
 .calc-tabella{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14px}
-.calc-tabella th,.calc-tabella td{border-bottom:1px solid var(--l);padding:8px 6px;text-align:right;overflow-wrap:anywhere}
-.calc-tabella th:first-child,.calc-tabella td:first-child{text-align:left}
+.calc-tabella th,.calc-tabella td{border-bottom:1px solid var(--l);padding:8px 6px;text-align:right;overflow-wrap:normal}
+.calc-tabella th:first-child,.calc-tabella td:first-child{text-align:left;white-space:nowrap}
 .calc-tabella th{font-size:13px;color:var(--m)}
 .calc-grafico{display:grid;gap:8px;margin:8px 0 18px}
 .calc-barra{display:grid;grid-template-columns:2.4rem minmax(0,1fr) auto;gap:8px;align-items:center}
@@ -304,7 +312,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
 <div class="wrap">
   <nav class="crumb" aria-label="Ruta"><ol><li><a href="/es">Inicio</a></li><li>Modelos Excel y planes financieros a medida</li></ol></nav>
   <h1>Modelos Excel y planes financieros a medida</h1>
-  <p>Modelos Excel FoglioPEF construidos sobre las partidas y los datos de tu actividad o de tu proyecto.</p>
+  <p class="breve">Modelos Excel FoglioPEF construidos sobre las partidas y los datos de tu actividad o de tu proyecto.</p>
   <p>FoglioPEF prepara modelos Excel para quien tiene que hacer los números de un inmueble, de una operación o de la caja de una pyme. Cada modelo sigue las mismas reglas: celdas de entrada separadas de los cálculos, fórmulas visibles, fórmulas Excel estándar, un panel con controles de coherencia y una guía de uso. Los modelos son herramientas de cálculo. Para un asesoramiento financiero, fiscal o legal se acude a un profesional.</p>
   
   <div class="offers"><article class="offer" id="fascia-150">
@@ -312,7 +320,7 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <img class="sheet" src="/media/sheet-budget-es.webp" srcset="/media/sheet-budget-es-400.webp 400w, /media/sheet-budget-es-600.webp 600w, /media/sheet-budget-es-800.webp 800w, /media/sheet-budget-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="1739" loading="lazy" decoding="async" alt="Captura de la hoja Excel del presupuesto mensual, con los datos de ejemplo del archivo">
   <p class="price"><strong>150 €</strong></p>
   
-  <ul><li>Tipo de modelo: un modelo FoglioPEF adaptado a las partidas y los datos de tu actividad.</li><li>Hojas y escenarios: resumen, 1-2 gráficos, fórmulas protegidas y guía de uso.</li><li>Revisiones: 1.</li></ul>
+  <ul><li>Tipo de modelo: un modelo FoglioPEF adaptado a las partidas y los datos de tu actividad.</li><li>Hojas y escenarios: resumen, <span class="tok">1-<wbr>2</span> gráficos, fórmulas protegidas y guía de uso.</li><li>Revisiones: 1.</li></ul>
   <p class="fine">7 días laborables.</p>
   <p><a class="btn" href="https://fogliopef.gumroad.com/l/ikdtbs" target="_blank" rel="noopener noreferrer">Comprar<span class="vh"> (se abre en una pestaña nueva)</span></a><span class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</span>
   <a class="btn ghost" href="mailto:fogliopef.team@gmail.com?subject=Solicitud%20de%20modelo%20a%20medida%20%E2%80%93%20Esencial%20%28150%20%E2%82%AC%29">Pedir información</a></p>
@@ -330,17 +338,17 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
   <img class="sheet" src="/media/sheet-plan-es.webp" srcset="/media/sheet-plan-es-400.webp 400w, /media/sheet-plan-es-600.webp 600w, /media/sheet-plan-es-800.webp 800w, /media/sheet-plan-es.webp 1200w" sizes="(max-width: 799px) calc(100vw - 32px), 330px" width="1200" height="726" loading="lazy" decoding="async" alt="Captura de la hoja Excel de resultados de una promoción, con los datos de ejemplo del archivo">
   <p class="price"><strong>350 €</strong></p>
   
-  <ul><li>Tipo de modelo: plan económico-financiero a 3-5 años para un banco o una convocatoria de ayudas.</li><li>Hojas y escenarios: cuenta de resultados, flujo de caja, balance simplificado, financiación y DSCR, análisis de sensibilidad.</li><li>Reuniones y asistencia: llamada inicial de 30 minutos, reunión de entrega de 45 minutos, 30 días de asistencia por correo electrónico.</li><li>Revisiones: 3.</li></ul>
+  <ul><li>Tipo de modelo: plan <span class="tok">económico-<wbr>financiero</span> a <span class="tok">3-<wbr>5</span> años para un banco o una convocatoria de ayudas.</li><li>Hojas y escenarios: cuenta de resultados, flujo de caja, balance simplificado, financiación y DSCR, análisis de sensibilidad.</li><li>Reuniones y asistencia: llamada inicial de 30 minutos, reunión de entrega de 45 minutos, 30 días de asistencia por correo electrónico.</li><li>Revisiones: 3.</li></ul>
   <p class="fine">19 días laborables.</p>
   <p><a class="btn" href="https://fogliopef.gumroad.com/l/zxhfva" target="_blank" rel="noopener noreferrer">Comprar<span class="vh"> (se abre en una pestaña nueva)</span></a><span class="vatnote">Al pagar con tarjeta en Gumroad, a los clientes particulares de la UE Gumroad puede añadirles el IVA de su país al pagar.</span>
   <a class="btn ghost" href="mailto:fogliopef.team@gmail.com?subject=Solicitud%20de%20modelo%20a%20medida%20%E2%80%93%20Completo%20%28350%20%E2%82%AC%29">Pedir información</a></p>
 </article></div>
-  <p>Después de la compra, escribe a fogliopef.team@gmail.com con el número de pedido y los datos: los días laborables cuentan desde la recepción de los datos completos.</p>
+  <p>Después de la compra, escribe a <span class="tok">fogliopef.<wbr>team@<wbr>gmail.<wbr>com</span> con el número de pedido y los datos: los días laborables cuentan desde la recepción de los datos completos.</p>
   <p class="fine">Plazos: los días laborables cuentan desde la recepción de los datos completos.</p>
-  <p>El modelo se entrega en español.</p>
+  <p class="breve">El modelo se entrega en español.</p>
   <p>Las reuniones y la asistencia por correo electrónico incluidas en tu nivel se realizan en italiano o en inglés, a tu elección.</p>
   <p class="fine">Si el modelo ya está a la venta: <a href="/es/catalogo">Ver el catálogo</a>.</p>
-  <section class="faq"><h2>Preguntas frecuentes</h2><dl><dt>¿Qué diferencia hay entre un plan de negocio y un plan económico-financiero?</dt><dd>El plan de negocio cuenta el proyecto y contiene los números; el plan económico-financiero es la parte numérica: cuenta de resultados, flujos de caja, balance previsional e indicadores.</dd><dt>¿El plan sirve para una convocatoria de ayudas?</dt><dd>El nivel Completo está pensado para un banco o una convocatoria; los estados se adaptan al esquema que pida la convocatoria, si lo hay. El resultado de la solicitud depende del organismo.</dd><dt>¿Desde cuándo cuentan los días laborables?</dt><dd>Desde la recepción de los datos completos.</dd><dt>¿Cuántas revisiones incluye?</dt><dd>1 en Esencial, 2 en Profesional, 3 en Completo.</dd><dt>¿El archivo tiene macros?</dt><dd>Usa fórmulas Excel estándar, como todos los modelos FoglioPEF.</dd></dl></section>
+  <section class="faq"><h2>Preguntas frecuentes</h2><dl><dt>¿Qué diferencia hay entre un plan de negocio y un plan <span class="tok">económico-<wbr>financiero</span>?</dt><dd>El plan de negocio cuenta el proyecto y contiene los números; el plan <span class="tok">económico-<wbr>financiero</span> es la parte numérica: cuenta de resultados, flujos de caja, balance previsional e indicadores.</dd><dt>¿El plan sirve para una convocatoria de ayudas?</dt><dd>El nivel Completo está pensado para un banco o una convocatoria; los estados se adaptan al esquema que pida la convocatoria, si lo hay. El resultado de la solicitud depende del organismo.</dd><dt>¿Desde cuándo cuentan los días laborables?</dt><dd>Desde la recepción de los datos completos.</dd><dt>¿Cuántas revisiones incluye?</dt><dd>1 en Esencial, 2 en Profesional, 3 en Completo.</dd><dt>¿El archivo tiene macros?</dt><dd>Usa fórmulas Excel estándar, como todos los modelos FoglioPEF.</dd></dl></section>
 </div>
 
 </main>
@@ -353,10 +361,10 @@ main p{text-align:justify;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:non
         <li><a href="https://incentiviperte.github.io/" target="_blank" rel="noopener noreferrer">IncentiviPerTe<span class="vh"> (se abre en una pestaña nueva)</span></a></li>
         <li><a href="https://fascicoloinchiaro.github.io/" target="_blank" rel="noopener noreferrer">Fascicolo in Chiaro<span class="vh"> (se abre en una pestaña nueva)</span></a></li>
         <li><a href="https://www.linkedin.com/company/fogliopef" target="_blank" rel="noopener noreferrer">LinkedIn<span class="vh"> (se abre en una pestaña nueva)</span></a></li>
-        <li><a href="mailto:fogliopef.team@gmail.com">fogliopef.team@gmail.com</a></li>
+        <li><a href="mailto:fogliopef.team@gmail.com"><span class="tok">fogliopef.<wbr>team@<wbr>gmail.<wbr>com</span></a></li>
       </ul>
     </nav>
-    <p data-k="disclaimer">Los modelos son herramientas de cálculo: no son asesoramiento financiero, fiscal ni legal.</p>
+    <p data-k="disclaimer" class="breve">Los modelos son herramientas de cálculo: no son asesoramiento financiero, fiscal ni legal.</p>
     <span class="firma-autore" role="img" aria-label="DD"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" d="M4.5 4.5H12A7.5 7.5 0 0 1 12 19.5H4.5Z M4.5 4.5A7.5 7.5 0 0 1 4.5 19.5"/></svg></span>
   </div>
 </footer>
