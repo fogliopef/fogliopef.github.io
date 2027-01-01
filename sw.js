@@ -1,4 +1,4 @@
-const CACHE = "fogliopef-c08910ffd9eb";
+const CACHE = "fogliopef-2830708d10f8";
 const PRECACHE = ["/offline.html", "/en/offline.html", "/es/offline.html", "/de/offline.html", "/style.css", "/logo-header.svg", "/logo-footer.svg", "/icon-192.png", "/icon-512.png", "/icon-512-maskable.png", "/apple-touch-icon.png", "/favicon-512.png", "/favicon.svg"];
 
 function paginaOffline(percorso) {
